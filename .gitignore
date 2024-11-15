@@ -10,3 +10,4 @@ build/
 
 # General
 .DS_Store
+config.bat
